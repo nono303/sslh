@@ -2,10 +2,10 @@
 - https://github.com/yrutschle/sslh
 - https://github.com/nono303/win-build-scripts
 ----
-### Version [2.3.1.1](https://github.com/yrutschle/sslh/commit/dc70cc0d3bcdbd3f35307b4785048bd1d8637552) - 2026-03-16
+### Version [2.3.1.28](https://github.com/yrutschle/sslh/commit/39d164f5a8835730fa336eb712f1ab08a3e96bd5) - 2026-10-20
 
 - x64
-- gcc `16.0.1 20260208`
+- gcc `17.0.0 20261004`
 
 :warning: **SSE2 / AVX / AVX2** 
 
@@ -23,7 +23,7 @@
 
 - **cygwin** `3.7.0` _(cygwin)_
    - *cygwin1.dll*
-- **pcre2** `10.47`_(cygwin)_
+- **pcre2** `10.49`_(cygwin)_
   - *cygpcre2-8-0.dll*
 
 - **libwrap** `7.6.26`_(cygwin)_
