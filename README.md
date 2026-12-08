@@ -2,7 +2,7 @@
 - https://github.com/yrutschle/sslh
 - https://github.com/nono303/win-build-scripts
 ----
-### Version [2.3.1.28](https://github.com/yrutschle/sslh/commit/39d164f5a8835730fa336eb712f1ab08a3e96bd5) - 2026-10-20
+### Version [2.3.1.34](https://github.com/yrutschle/sslh/commit/d78defdfe7cb9af1b0fa63eb6a7cc0e226d48043) - 2026-12-07
 
 - x64
 - gcc `17.0.0 20261004`
@@ -18,7 +18,7 @@
 > If you have Cygwin already installed, you don't need `cygwin1.dll`, `cygpcre2-8-0.dll`, `cygev-4.dll` and `cygwrap-0.dll`
 > Just ensure that you have packages `libpcre2_8_0` ,`libev4` and `libwrap0` installed and `/bin` Cygwin path is correctly set in Windows `PATH` environment variable
 
-- **[libconfig](https://github.com/hyperrealm/libconfig/releases/tag/v1.8.2)** `1.8.2`_(build)_
+- **[libconfig](https://github.com/hyperrealm/libconfig/releases/tag/v1.8.3)** `1.8.3`_(build)_
   - *cygconfig-11.dll*
 
 - **cygwin** `3.7.0` _(cygwin)_

@@ -1,21 +1,21 @@
 filename;date;x;set;pver;product;description
-/x64/avx/cygconfig-11.dll;20/10/2026 05:46;64;avx (238);1.8.2;cygconfig-11;arch:x64-avx gcc:17.0.0 tag:1.8.2 date:2025-12-14
-/x64/avx/echosrv.exe;20/10/2026 05:47;64;avx (1110);2.3.1.28;echosrv;arch:x64-avx gcc:17.0.0 branch:master commit:39d164f date:2026-10-18 (libconfig:1.8.2)
-/x64/avx/sslh-ev.exe;20/10/2026 05:47;64;avx (1571);2.3.1.28;sslh-ev;arch:x64-avx gcc:17.0.0 branch:master commit:39d164f date:2026-10-18 (libconfig:1.8.2)
-/x64/avx/sslh-fork.exe;20/10/2026 05:47;64;avx (1463);2.3.1.28;sslh-fork;arch:x64-avx gcc:17.0.0 branch:master commit:39d164f date:2026-10-18 (libconfig:1.8.2)
-/x64/avx/sslh-select.exe;20/10/2026 05:47;64;avx (1638);2.3.1.28;sslh-select;arch:x64-avx gcc:17.0.0 branch:master commit:39d164f date:2026-10-18 (libconfig:1.8.2)
-/x64/avx2/cygconfig-11.dll;20/10/2026 05:38;64;avx (226);1.8.2;cygconfig-11;arch:x64-avx2 gcc:17.0.0 tag:1.8.2 date:2025-12-14
-/x64/avx2/echosrv.exe;20/10/2026 05:38;64;avx (1392);2.3.1.28;echosrv;arch:x64-avx2 gcc:17.0.0 branch:master commit:39d164f date:2026-10-18 (libconfig:1.8.2)
-/x64/avx2/sslh-ev.exe;20/10/2026 05:38;64;avx (1884);2.3.1.28;sslh-ev;arch:x64-avx2 gcc:17.0.0 branch:master commit:39d164f date:2026-10-18 (libconfig:1.8.2)
-/x64/avx2/sslh-fork.exe;20/10/2026 05:38;64;avx (1784);2.3.1.28;sslh-fork;arch:x64-avx2 gcc:17.0.0 branch:master commit:39d164f date:2026-10-18 (libconfig:1.8.2)
-/x64/avx2/sslh-select.exe;20/10/2026 05:38;64;avx (1986);2.3.1.28;sslh-select;arch:x64-avx2 gcc:17.0.0 branch:master commit:39d164f date:2026-10-18 (libconfig:1.8.2)
-/x64/cygev-4.dll;01/01/1970 02:00;64;;n/a;n/a;n/a
-/x64/cygpcre2-8-0.dll;03/10/2026 13:53;64;;n/a;n/a;n/a
-/x64/cygwin1.dll;30/09/2026 15:42;64;;3.7.0;Cygwin;Cygwin POSIX Emulation DLL
-/x64/cygwrap-0.dll;01/01/1970 02:00;64;;n/a;n/a;n/a
-/x64/nssm-2.25.0.exe;12/11/2024 10:32;64;avx (183);2.2.25.0;nssm:nssm-2.25.0;arch:x64 vcver:14.40[vs17] commit:a1c3260 branch:master date:2021-12-16
-/x64/sse2/cygconfig-11.dll;20/10/2026 05:41;64;;1.8.2;cygconfig-11;arch:x64 gcc:17.0.0 tag:1.8.2 date:2025-12-14
-/x64/sse2/echosrv.exe;20/10/2026 05:42;64;;2.3.1.28;echosrv;arch:x64 gcc:17.0.0 branch:master commit:39d164f date:2026-10-18 (libconfig:1.8.2)
-/x64/sse2/sslh-ev.exe;20/10/2026 05:42;64;;2.3.1.28;sslh-ev;arch:x64 gcc:17.0.0 branch:master commit:39d164f date:2026-10-18 (libconfig:1.8.2)
-/x64/sse2/sslh-fork.exe;20/10/2026 05:42;64;;2.3.1.28;sslh-fork;arch:x64 gcc:17.0.0 branch:master commit:39d164f date:2026-10-18 (libconfig:1.8.2)
-/x64/sse2/sslh-select.exe;20/10/2026 05:42;64;;2.3.1.28;sslh-select;arch:x64 gcc:17.0.0 branch:master commit:39d164f date:2026-10-18 (libconfig:1.8.2)
+/x64/avx/cygconfig-11.dll;08/12/2026 11:49;64;;1.8.3;cygconfig-11;arch:x64-avx gcc:17.0.0 tag:1.8.3 date:2026-10-21
+/x64/avx/echosrv.exe;08/12/2026 11:50;64;avx (1110);2.3.1.34;echosrv;arch:x64-avx gcc:17.0.0 branch:master commit:d78defd date:2026-12-07 (libconfig:1.8.3)
+/x64/avx/sslh-ev.exe;08/12/2026 11:50;64;avx (1569);2.3.1.34;sslh-ev;arch:x64-avx gcc:17.0.0 branch:master commit:d78defd date:2026-12-07 (libconfig:1.8.3)
+/x64/avx/sslh-fork.exe;08/12/2026 11:50;64;avx (1463);2.3.1.34;sslh-fork;arch:x64-avx gcc:17.0.0 branch:master commit:d78defd date:2026-12-07 (libconfig:1.8.3)
+/x64/avx/sslh-select.exe;08/12/2026 11:50;64;avx (1636);2.3.1.34;sslh-select;arch:x64-avx gcc:17.0.0 branch:master commit:d78defd date:2026-12-07 (libconfig:1.8.3)
+/x64/avx2/cygconfig-11.dll;08/12/2026 11:51;64;;1.8.3;cygconfig-11;arch:x64-avx2 gcc:17.0.0 tag:1.8.3 date:2026-10-21
+/x64/avx2/echosrv.exe;08/12/2026 11:52;64;avx (1392);2.3.1.34;echosrv;arch:x64-avx2 gcc:17.0.0 branch:master commit:d78defd date:2026-12-07 (libconfig:1.8.3)
+/x64/avx2/sslh-ev.exe;08/12/2026 11:52;64;avx (1882);2.3.1.34;sslh-ev;arch:x64-avx2 gcc:17.0.0 branch:master commit:d78defd date:2026-12-07 (libconfig:1.8.3)
+/x64/avx2/sslh-fork.exe;08/12/2026 11:52;64;avx (1784);2.3.1.34;sslh-fork;arch:x64-avx2 gcc:17.0.0 branch:master commit:d78defd date:2026-12-07 (libconfig:1.8.3)
+/x64/avx2/sslh-select.exe;08/12/2026 11:52;64;avx (1984);2.3.1.34;sslh-select;arch:x64-avx2 gcc:17.0.0 branch:master commit:d78defd date:2026-12-07 (libconfig:1.8.3)
+/x64/cygev-4.dll;01/01/1970 01:00;64;;n/a;n/a;n/a
+/x64/cygpcre2-8-0.dll;03/10/2026 12:53;64;;n/a;n/a;n/a
+/x64/cygwin1.dll;10/11/2026 22:28;64;;3.7.0;Cygwin;Cygwin POSIX Emulation DLL
+/x64/cygwrap-0.dll;01/01/1970 01:00;64;;n/a;n/a;n/a
+/x64/nssm-2.25.0.exe;12/11/2024 09:32;64;avx (183);2.2.25.0;nssm:nssm-2.25.0;arch:x64 vcver:14.40[vs17] commit:a1c3260 branch:master date:2021-12-16
+/x64/sse2/cygconfig-11.dll;08/12/2026 11:47;64;;1.8.3;cygconfig-11;arch:x64 gcc:17.0.0 tag:1.8.3 date:2026-10-21
+/x64/sse2/echosrv.exe;08/12/2026 11:47;64;;2.3.1.34;echosrv;arch:x64 gcc:17.0.0 branch:master commit:d78defd date:2026-12-07 (libconfig:1.8.3)
+/x64/sse2/sslh-ev.exe;08/12/2026 11:47;64;;2.3.1.34;sslh-ev;arch:x64 gcc:17.0.0 branch:master commit:d78defd date:2026-12-07 (libconfig:1.8.3)
+/x64/sse2/sslh-fork.exe;08/12/2026 11:47;64;;2.3.1.34;sslh-fork;arch:x64 gcc:17.0.0 branch:master commit:d78defd date:2026-12-07 (libconfig:1.8.3)
+/x64/sse2/sslh-select.exe;08/12/2026 11:47;64;;2.3.1.34;sslh-select;arch:x64 gcc:17.0.0 branch:master commit:d78defd date:2026-12-07 (libconfig:1.8.3)
