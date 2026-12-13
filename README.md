@@ -2,7 +2,7 @@
 - https://github.com/yrutschle/sslh
 - https://github.com/nono303/win-build-scripts
 ----
-### Version [2.3.1.34](https://github.com/yrutschle/sslh/commit/d78defdfe7cb9af1b0fa63eb6a7cc0e226d48043) - 2026-12-07
+### Version [2.3.1.43](https://github.com/yrutschle/sslh/commit/6d25d3dcbed3f712b9d2fcb49443fd7c23d62e0a) - 2026-12-12
 
 - x64
 - gcc `17.0.0 20261004`
